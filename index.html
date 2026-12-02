@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>My To-Do List</h1>
+      <p class="subtitle">Organize your daily tasks</p>
+    </header>
+
+    <form class="input-section" id="taskForm">
+      <input id="taskInput" type="text" placeholder="Enter a new task..." aria-label="New task" autocomplete="off">
+      <button type="submit" id="addBtn">Add Task</button>
+    </form>
+
+    <section class="task-info" aria-live="polite">
+      <span id="remaining">0 tasks remaining</span>
+      <span id="total">0 total</span>
+    </section>
+
+    <nav class="filters" aria-label="Filter tasks">
+      <button type="button" class="filter active" data-filter="all">All</button>
+      <button type="button" class="filter" data-filter="active">Active</button>
+      <button type="button" class="filter" data-filter="completed">Completed</button>
+    </nav>
+
+    <ul id="taskList" class="task-list"></ul>
+    <p id="emptyMessage" class="empty-message">No tasks here. Add one to get started!</p>
+
+    <button type="button" id="clearBtn" class="clear-btn" disabled>Clear Completed</button>
+    <footer>Tasks are saved automatically in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
